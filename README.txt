@@ -10,3 +10,7 @@ Logo files (assets/img):
 
 Before launch:
 1. Domain/hosting: any static host works (Netlify, Vercel, GitHub Pages, cPanel).
+
+Portfolio images live in assets/img/work (full size + -sm thumbnails).
+The certificates section was removed for now; its logos are still in assets/logos if you want it back.
+Social preview image: assets/img/og-banner.jpg

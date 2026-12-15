@@ -36,7 +36,7 @@
   // typed role
   var typed=document.getElementById('typed');
   if(typed && !reduce){
-    var words=['Web Developer.','Android Developer.','IT Help Desk.','Teacher.'],w=0,i=0,del=false;
+    var words=['Web developer.','Android developer.','Project manager.','Teacher.'],w=0,i=0,del=false;
     (function tick(){
       var word=words[w];
       typed.textContent=word.slice(0,i);
